@@ -12,6 +12,8 @@ export function build() {
 const $ = (id) => document.getElementById(id), T = window.THREE;
 if (!T) {
   $('load').textContent = '3D 라이브러리를 불러오지 못했습니다. 새로고침해 주세요.';
+} else if (!document.createElement('canvas').getContext('webgl2')) {
+  $('load').textContent = '이 브라우저에서는 3D 화면을 열 수 없습니다. 최신 크롬이나 사파리로 열어 주세요.';
 } else {
 ${body}
 }
