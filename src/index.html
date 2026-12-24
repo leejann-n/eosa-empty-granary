@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>암행어사, 빈 곳간</title>
+<meta name="claude:search" content="조선 시대 고을을 배경으로 한 3D 추리 게임. 암행어사가 되어 가을, 겨울, 봄, 여름 네 장에 걸쳐 주민에게 말을 걸고, 방 안을 뒤져 단서를 찾고, 범인을 지목해 판결을 내린다. 판결에 따라 다음 계절의 이야기와 결말이 달라진다. 한복 입은 미니어처 캐릭터와 기와집이 있는 디오라마 화면. Joseon secret inspector mystery adventure with branching story, Three.js, Korean.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=East+Sea+Dokdo&family=Gowun+Dodum&display=swap">
+<style>
+/*__CSS__*/
+</style></head><body>
+<canvas id="view" aria-label="조선 마을 3D 화면"></canvas>
+<section id="top"><h1 id="ttl">1장. 빈 곳간</h1><div id="clock">첫째 날, 오전 9시</div><p id="todo"></p></section>
+<nav id="folk" aria-label="주민 찾아가기"></nav>
+<button id="mini" aria-label="고을 지도 펼치기"><canvas id="mc" width="300" height="300"></canvas></button>
+<button id="qual">설정</button>
+<div id="bar"><button id="note">수첩 <b id="cnt">0</b></button><button id="wait">밤까지 기다리기</button><button id="out" class="go">출두</button></div>
+<section id="talk" hidden aria-live="polite"><h2 id="nm"></h2><canvas id="tp" width="144" height="144" aria-hidden="true"></canvas><p id="line"></p><div id="ask"></div></section>
+<div id="sheet" hidden role="dialog" aria-modal="true"><div id="page"></div></div>
+<div id="toast" role="status"></div>
+<div id="cry"><canvas id="fx"></canvas><p id="pre">이것이 보이지 않느냐</p>
+<div id="mp"><svg viewBox="0 0 240 270"><defs><radialGradient id="mg" cx=".36" cy=".28" r=".85"><stop offset="0" stop-color="#ffe9a6"/><stop offset=".45" stop-color="#dba63c"/><stop offset="1" stop-color="#7a4d12"/></radialGradient><linearGradient id="mr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".5" stop-color="#a8701f"/><stop offset="1" stop-color="#5a360a"/></linearGradient><g id="hs"><path d="M-23 4C-24-7-10-9 2-8C7-13 10-20 14-26L17-21L25-17C28-15 28-11 24-11L18-12C17-6 17-1 14 3C20 7 26 6 30 11L27 14C21 11 14 11 9 8L-9 8C-14 13-22 14-27 20L-30 17C-26 11-20 9-19 4C-26 3-30 6-34 1C-30 1-27-2-23-2Z"/><path d="M8 6C12 13 12 17 18 22L15 25C9 20 6 14 3 8ZM-14 6C-11 13-15 18-16 26L-20 26C-20 18-18 12-20 6Z"/></g></defs>
+<path d="M97 36c-6-34 52-34 46 0" fill="none" stroke="url(#mr)" stroke-width="13"/><path d="M120 12C96-14 70 4 78 30" fill="none" stroke="#c8402f" stroke-width="7"/><circle cx="120" cy="151" r="112" fill="#4a2c08"/><circle cx="120" cy="146" r="112" fill="url(#mr)"/><circle cx="120" cy="146" r="101" fill="url(#mg)"/><circle cx="120" cy="146" r="91" fill="none" stroke="#7a4d12" stroke-width="3"/><circle cx="120" cy="147.500" r="91" fill="none" stroke="#fff0b8" stroke-width="1.500" opacity=".7"/>
+<g fill="#fff0b8" opacity=".85"><use href="#hs" transform="translate(121.500 99.500) scale(1.450)"/><use href="#hs" transform="translate(121.500 149.500) scale(1.450)"/><use href="#hs" transform="translate(121.500 199.500) scale(1.450)"/></g><g fill="#5f3a0c"><use href="#hs" transform="translate(120 97) scale(1.450)"/><use href="#hs" transform="translate(120 147) scale(1.450)"/><use href="#hs" transform="translate(120 197) scale(1.450)"/></g></svg></div>
+<div id="shout"></div></div>
+<section id="title" hidden><h1>암행어사</h1><p>빈 곳간</p><div></div><small>판결이 다음 계절을 바꾸는 조선 추리극. 사건과 인물은 모두 지어낸 것입니다.</small></section>
+<div id="tip" hidden role="status"><span id="tipt"></span><button id="skip">건너뛰기</button></div>
+<div id="ttc" aria-live="polite"></div>
+<div id="load">고개를 넘어 마을로 가는 중</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script>
+/*__JS__*/
+</script>
+</body></html>
