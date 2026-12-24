@@ -2,6 +2,8 @@
   "name": "eosa-empty-granary",
   "version": "1.0.0",
   "private": true,
+  "license": "UNLICENSED",
+  "author": "이재은",
   "description": "암행어사, 빈 곳간: 판결이 다음 계절을 바꾸는 3D 조선 추리극",
   "type": "module",
   "scripts": {
