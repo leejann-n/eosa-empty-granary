@@ -15,6 +15,7 @@
 - `src/world`: 땅, 집, 지역, 나무
 - `src/people`: 얼굴(`faces.js`의 LOOK), 몸, 주민 목록(WHO)
 - `src/story`: 장별 단서와 대사, 방 안 물건은 `src/game/rooms.js`의 HOT, 견문록은 `lore.js`
+- `portfolio/`: 제작기 페이지. 빌드할 때 `dist/portfolio/`로 그대로 복사된다
 - `src/game`: 대화, 조사, 지도, 하루, 판결, 첫 화면
 
 ## 꼭 알아둘 이름

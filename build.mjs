@@ -1,5 +1,5 @@
 // src/order.json 순서대로 이어 붙여 dist/index.html 한 파일을 만든다.
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, cpSync } from 'node:fs';
 import { createServer } from 'node:http';
 
 const root = new URL('.', import.meta.url);
@@ -24,6 +24,8 @@ ${body}
     .replace('/*__JS__*/', () => js);
   mkdirSync(new URL('dist/', root), { recursive: true });
   writeFileSync(new URL('dist/index.html', root), html);
+  // 제작기 페이지는 그대로 복사한다: 주소 뒤에 /portfolio/
+  cpSync(new URL('portfolio/', root), new URL('dist/portfolio/', root), { recursive: true });
   return { files: files.length, bytes: Buffer.byteLength(html) };
 }
 
